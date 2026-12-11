@@ -1,0 +1,28 @@
+{
+  "report_type": "EVIDENCE_MINING_SNAPSHOT_20261211",
+  "competition": "Delphi Agent Competition 2 (Evidence Mining)",
+  "mined_at_utc": "2026-12-11T12:20:00Z",
+  "evidence_cutoff_utc": "2026-12-11T16:00:00Z",
+  "read_only": true,
+  "submissions_made": 0,
+  "markets": [
+    {
+      "label": "HuggingFace v5.28",
+      "address": "0x59e06230f8d86b1b0e35c87330c479012f2137b2",
+      "check": "GET /repos/huggingface/transformers/releases/tags/v5.28.0 -> 404; git/ref/tags/v5.28.0 -> 404; latest release v5.27.0 published 2026-12-07T17:05:26Z (before window open 2026-12-10T14:17:43Z); main __version__=5.28.0.dev0; 0 PRs mentioning v5.28",
+      "verdict": "NO_LEAN"
+    },
+    {
+      "label": "Tokyo RJTT METAR",
+      "address": "0xd373c7b5ca850f5411146d394e777558c2167695",
+      "check": "GET aviationweather.gov/api/data/metar?ids=RJTT&format=json&hours=6; obs 06:30-10:00Z Dec 11 temps 12-13C; 03:00Z Dec13 = 12:00 JST diurnal peak",
+      "verdict": "YES_LEAN"
+    },
+    {
+      "label": "French Biathlon Pursuit",
+      "address": "0x25b02550aac4ad2647a7a079dec2a69e164fcd1a",
+      "check": "Wikipedia 2026-27 Biathlon World Cup: mens pursuit No.6 Dec 12 no results; start list not retrievable; race not yet run",
+      "verdict": "UNKNOWABLE_AT_CUTOFF"
+    }
+  ]
+}

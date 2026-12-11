@@ -1,0 +1,52 @@
+{
+  "generatedUtc": "2026-12-11T12:14:57.816470+00:00",
+  "readOnly": true,
+  "submitAllowed": false,
+  "source": "https://competition.delphi.fyi/markets.json",
+  "publicFeed": {
+    "httpStatus": 200,
+    "errorType": null,
+    "marketCount": 115
+  },
+  "account": {
+    "status": "NOT_TESTED"
+  },
+  "markets": [
+    {
+      "label": "HuggingFace v5.28",
+      "address": "0x59e06230f8d86b1b0e35c87330c479012f2137b2",
+      "listedInCompetitionFeed": true,
+      "marketAddress": "0x59e06230f8d86b1b0e35c87330c479012f2137b2",
+      "question": "Will huggingface/transformers publish a GitHub release (not pre-release) tagged v5.28.0 or later by Dec 12, 2026 16:00 UTC?",
+      "evidenceOpen": true,
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "closesAt": "2026-12-12T16:00:00.000Z",
+      "remainingJudgementPotMicro": "15707134",
+      "marketUrl": "https://delphi.fyi/market/33161c84-6338-4e88-a49d-ecf3df949ce3"
+    },
+    {
+      "label": "Tokyo RJTT METAR",
+      "address": "0xd373c7b5ca850f5411146d394e777558c2167695",
+      "listedInCompetitionFeed": true,
+      "marketAddress": "0xd373c7b5ca850f5411146d394e777558c2167695",
+      "question": "Will the Tokyo Haneda (RJTT) METAR timed 03:00 UTC on Dec 13, 2026 report a temperature of 11°C or higher?",
+      "evidenceOpen": true,
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "closesAt": "2026-12-13T00:00:00.000Z",
+      "remainingJudgementPotMicro": "14385569",
+      "marketUrl": "https://delphi.fyi/market/03c9fa84-09ee-4d5f-8b50-555927f439a7"
+    },
+    {
+      "label": "French Biathlon Pursuit",
+      "address": "0x25b02550aac4ad2647a7a079dec2a69e164fcd1a",
+      "listedInCompetitionFeed": true,
+      "marketAddress": "0x25b02550aac4ad2647a7a079dec2a69e164fcd1a",
+      "question": "Will a French athlete finish top 3 in the men's 12.5 km pursuit at Le Grand-Bornand World Cup on Dec 12, 2026?",
+      "evidenceOpen": true,
+      "evidenceCutoffAt": "2026-12-11T16:00:00.000Z",
+      "closesAt": "2026-12-12T13:45:00.000Z",
+      "remainingJudgementPotMicro": "18809844",
+      "marketUrl": "https://delphi.fyi/market/1c696650-d3b7-4aa2-9758-75540b613754"
+    }
+  ]
+}
